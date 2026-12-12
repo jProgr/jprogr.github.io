@@ -1,7 +1,7 @@
 ---
 title: "Books read"
 permalink: "/books-read"
-updated_date: "261012"
+updated_date: "261212"
 ---
 
 # Books read
@@ -94,6 +94,7 @@ These are lists of the books that I have read and enjoyed enough to put in a lis
 - El autoritarismo científico - Javier Peteiro Cartelle.
 - Soy un gato - Natsume Souseki.
 - Lo bello y lo triste - Yasunari Kawabata.
+- Tao Te Ching - Lao Tse.
 - ¿Sueñan los androides con ovejas eléctricas? - Philip K. Dick.
 - Máster de fotografía - Michael Busselle, Julien Busselle.
 - Crónicas marcianas - Ray Bradbury.
@@ -111,6 +112,7 @@ These are lists of the books that I have read and enjoyed enough to put in a lis
 - Mundo anillo - Larry Niven.
 - Packaging - Màrius Sala.
 - Teoría del psicoanálisis - C.G. Jung.
+- El hombre en busca de sentido - Viktor Frankl.
 - ¿Cómo nacen los objetos? - Bruno Munari.
 - La venganza de la Tierra - James Lovelock.
 - 1001 trucos publicitarios - Luc Dupont.
