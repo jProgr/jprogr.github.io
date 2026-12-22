@@ -1,7 +1,7 @@
 ---
 title: "Books read"
 permalink: "/books-read"
-updated_date: "261212"
+updated_date: "261221"
 ---
 
 # Books read
@@ -95,6 +95,7 @@ These are lists of the books that I have read and enjoyed enough to put in a lis
 - Soy un gato - Natsume Souseki.
 - Lo bello y lo triste - Yasunari Kawabata.
 - Tao Te Ching - Lao Tse.
+- Perplejos y descarriados - Fernando Escalante Gonzalbo.
 - ¿Sueñan los androides con ovejas eléctricas? - Philip K. Dick.
 - Máster de fotografía - Michael Busselle, Julien Busselle.
 - Crónicas marcianas - Ray Bradbury.
